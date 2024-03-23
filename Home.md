@@ -1,1 +1,1 @@
-Welcome to the Team-Finder-Common wiki!
+Welcome to the Team-Finder-Wiki!
